@@ -1,0 +1,42 @@
+<Solution>
+  <Folder Name="/Task0/">
+    <Project Path="Tyuiu.PlotnikovIA.Sprint2.Task0.V17.Lib/Tyuiu.PlotnikovIA.Sprint2.Task0.V17.Lib.csproj" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint2.Task0.V17.Test/Tyuiu.PlotnikovIA.Sprint2.Task0.V17.Test.csproj" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint2.Task0.V17/Tyuiu.PlotnikovIA.Sprint2.Task0.V17.csproj" />
+  </Folder>
+  <Folder Name="/Task1/">
+    <Project Path="Tyuiu.PlotnikovIA.Sprint2.Task1.V12.Lib/Tyuiu.PlotnikovIA.Sprint2.Task1.V12.Lib.csproj" Id="c940fd82-5256-4ee4-a670-11d2dc4fb38e" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint2.Task1.V12.Test/Tyuiu.PlotnikovIA.Sprint2.Task1.V12.Test.csproj" Id="8842c1c8-82dd-4dfc-960c-a2f6859d375c" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint2.Task1.V12/Tyuiu.PlotnikovIA.Sprint2.Task1.V12.csproj" Id="e36226ee-6a81-45c3-8ee8-60752f8d154b" />
+  </Folder>
+  <Folder Name="/Task2/">
+    <Project Path="Tyuiu.PlotnikovIA.Sprint2.Task2.V9.Lib/Tyuiu.PlotnikovIA.Sprint2.Task2.V9.Lib.csproj" Id="67e7034f-a9ac-4ba7-beab-71e215a200b9" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint2.Task2.V9.Test/Tyuiu.PlotnikovIA.Sprint2.Task2.V9.Test.csproj" Id="c8293130-aad2-49e1-a333-9c833cdbe08e" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint2.Task2.V9/Tyuiu.PlotnikovIA.Sprint2.Task2.V9.csproj" Id="e2c2a85e-161c-41be-8d40-95b4bd90f1f6" />
+  </Folder>
+  <Folder Name="/Task3/">
+    <Project Path="Tyuiu.PlotnikovIA.Sprint2.Task3.V13.Lib/Tyuiu.PlotnikovIA.Sprint2.Task3.V13.Lib.csproj" Id="a5b8712f-2597-4361-b85f-04446235c20c" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint2.Task3.V13.Test/Tyuiu.PlotnikovIA.Sprint2.Task3.V13.Test.csproj" Id="be155859-cee4-47a2-8610-e38be7e3a47c" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint2.Task3.V13/Tyuiu.PlotnikovIA.Sprint2.Task3.V13.csproj" Id="fb3a31f1-6f05-45c6-862e-a00963e87788" />
+  </Folder>
+  <Folder Name="/Task4/">
+    <Project Path="Tyuiu.PlotnikovIA.Sprint2.Task4.V26.Lib/Tyuiu.PlotnikovIA.Sprint2.Task4.V26.Lib.csproj" Id="f38eaa88-9d34-474f-80ef-f888ad0ded79" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint2.Task4.V26.Test/Tyuiu.PlotnikovIA.Sprint2.Task4.V26.Test.csproj" Id="3ff7ee4c-76ea-460c-aebb-d7b0a09b6caf" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint2.Task4.V26/Tyuiu.PlotnikovIA.Sprint2.Task4.V26.csproj" Id="0b4db487-950e-447c-940e-7a8d9d94ce62" />
+  </Folder>
+  <Folder Name="/Task5/">
+    <Project Path="Tyuiu.PlotnikovIA.Sprint2.Task5.V14.Lib/Tyuiu.PlotnikovIA.Sprint2.Task5.V14.Lib.csproj" Id="f1d4bfe5-82b0-4656-bc39-2d52d2088d21" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint2.Task5.V14.Test/Tyuiu.PlotnikovIA.Sprint2.Task5.V14.Test.csproj" Id="36a82c83-00dd-4258-b58e-dfbc3524fdf9" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint2.Task5.V14/Tyuiu.PlotnikovIA.Sprint2.Task5.V14.csproj" Id="6d6ad49f-d0c0-4fbf-8480-3b694905a470" />
+  </Folder>
+  <Folder Name="/Task6/">
+    <Project Path="Tyuiu.PlotnikovIA.Sprint2.Task6.V8.Lib/Tyuiu.PlotnikovIA.Sprint2.Task6.V8.Lib.csproj" Id="ec1b4e81-ec3f-4e08-9bb7-14501dd2b45a" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint2.Task6.V8.Test/Tyuiu.PlotnikovIA.Sprint2.Task6.V8.Test.csproj" Id="f4941c45-15b4-4c35-a1d8-233af8c2e57f" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint2.Task6.V8/Tyuiu.PlotnikovIA.Sprint2.Task6.V8.csproj" Id="119ddf0f-69f7-46ce-8d20-8dcd0b1bfd14" />
+  </Folder>
+  <Folder Name="/Task7/">
+    <Project Path="Tyuiu.PlotnikovIA.Sprint2.Task7.V6.Lib/Tyuiu.PlotnikovIA.Sprint2.Task7.V6.Lib.csproj" Id="5ec84ca0-cec6-45e0-be7a-9499443f2cb7" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint2.Task7.V6.Test/Tyuiu.PlotnikovIA.Sprint2.Task7.V6.Test.csproj" Id="de12bc2c-3368-4182-82bd-2b8780373ef1" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint2.Task7.V6/Tyuiu.PlotnikovIA.Sprint2.Task7.V6.csproj" Id="e8d1eb18-f41d-48a3-a92e-cad6215a7da9" />
+  </Folder>
+</Solution>
