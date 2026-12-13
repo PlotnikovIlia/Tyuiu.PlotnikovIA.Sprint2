@@ -1,6 +1,6 @@
-﻿using Tyuiu.PlotnikovIA.Sprint2.Task5.V14.Lib;
+﻿using Tyuiu.PlotnikovIA.Sprint2.Task5.V4.Lib;
 
-namespace Tyuiu.PlotnikovIA.Sprint2.Task5.V14
+namespace Tyuiu.PlotnikovIA.Sprint2.Task5.V4
 {
     internal class Program
     {
@@ -11,37 +11,36 @@ namespace Tyuiu.PlotnikovIA.Sprint2.Task5.V14
             Console.Title = "Спринт #2 | Выполнил: Плотников И. А. | НТм25-1";
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* Спринт #2                                                               *");
-            Console.WriteLine("* Тема: Базовые навыки работы в С#                                        *");
+            Console.WriteLine("* Тема: Оператор switch                                                   *");
             Console.WriteLine("* Задание #5                                                              *");
-            Console.WriteLine("* Вариант #14                                                             *");
-            Console.WriteLine("* Выполнил: Плотников Илья Алексеевич | НТм25-1                             *");
+            Console.WriteLine("* Вариант #4                                                              *");
+            Console.WriteLine("* Выполнил: Плотников Илья Алексеевич | НТм25-1                           *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* УСЛОВИЕ:                                                                *");
-            Console.WriteLine("* Написать программу, которая которая использует оператор switch          *");
-            Console.WriteLine("* вычисляет требуемое значение и возвращает результат.                    *");
+            Console.WriteLine("* Мастям игральных карт условно присвоены следующие порядковые номера:    *");
+            Console.WriteLine("* масти «пики» — 1, масти «трефы» — 2, масти «бубны» — 3, масти «червы» — 4.*");
+            Console.WriteLine("* По заданному номеру масти m (1 <= m <= 4) определить название масти.    *");
+            Console.WriteLine("*                                                                         *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* ИСХОДНЫЕ ДАННЫЕ:                                                        *");
             Console.WriteLine("***************************************************************************");
 
-
-            int k = 0;
-            Console.WriteLine("Введите k");
-            k = Convert.ToInt16(Console.ReadLine());
-
-            int d = 0;
-            Console.WriteLine("Введите d");
-            d = Convert.ToInt16(Console.ReadLine());
-
+            Console.WriteLine("Введите номер масти (1-4):");
+            var mStr = Console.ReadLine();
+            if (mStr is null)
+            {
+                Console.WriteLine("Введите нормально в следующий раз");
+                return;
+            }
+            var m = Convert.ToInt32(mStr);
 
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* РЕЗУЛЬТАТ:                                                              *");
             Console.WriteLine("***************************************************************************");
 
-            string res = ds.FindDayName(k, d);
+            Console.WriteLine(ds.FindCardSuit(m));
 
-            Console.WriteLine(res);
-
-            Console.ReadKey();
+            Console.Read();
         }
     }
 }
