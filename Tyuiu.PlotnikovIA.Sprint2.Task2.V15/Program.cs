@@ -1,7 +1,6 @@
-﻿
-using Tyuiu.PlotnikovIA.Sprint2.Task2.V9.Lib;
+﻿using Tyuiu.PlotnikovIA.Sprint2.Task2.V15.Lib;
 
-namespace Tyuiu.PlotnikovIA.Sprint2.Task2.V9
+namespace Tyuiu.PlotnikovIA.Sprint2.Task2.V15
 {
     internal class Program
     {
@@ -12,37 +11,46 @@ namespace Tyuiu.PlotnikovIA.Sprint2.Task2.V9
             Console.Title = "Спринт #2 | Выполнил: Плотников И. А. | НТм25-1";
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* Спринт #2                                                               *");
-            Console.WriteLine("* Тема: Базовые навыки работы в С#                                        *");
+            Console.WriteLine("* Тема: Оператор if - else                                                *");
             Console.WriteLine("* Задание #2                                                              *");
-            Console.WriteLine("* Вариант #9                                                              *");
-            Console.WriteLine("* Выполнил: Плотников Илья Алексеевич | НТм25-1                             *");
+            Console.WriteLine("* Вариант #15                                                             *");
+            Console.WriteLine("* Выполнил: Плотников Илья Алексеевич | НТм25-1                           *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* УСЛОВИЕ:                                                                *");
-            Console.WriteLine("* Написать программу, которая запрашивает целые значения с клавиатуры и   *");
-            Console.WriteLine("* вычисляет находится ли точка с координатами X,Y в заштрихованной области*");
+            Console.WriteLine("* Написать программу, которая запрашивает целые значения с клавиатуры     *");
+            Console.WriteLine("* и вычисляет находится ли точка с координатами X,Y в заштрихованной      *");
+            Console.WriteLine("* области.                                                                *");
             Console.WriteLine("*                                                                         *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* ИСХОДНЫЕ ДАННЫЕ:                                                        *");
             Console.WriteLine("***************************************************************************");
 
+            Console.WriteLine("Введите координату X:");
+            var xStr = Console.ReadLine();
+            if (xStr is null)
+            {
+                Console.WriteLine("Введите нормально в следующий раз");
+                return;
+            }
+            var x = Convert.ToInt32(xStr);
 
-            var x = 0;
-            var y = 0;
-            Console.WriteLine("Введите x");
-            x = Convert.ToInt32(Console.ReadLine());
-            Console.WriteLine("Введите y");
-            y = Convert.ToInt32(Console.ReadLine());
-
+            Console.WriteLine("Введите координату Y:");
+            var yStr = Console.ReadLine();
+            if (yStr is null)
+            {
+                Console.WriteLine("Введите нормально в следующий раз");
+                return;
+            }
+            var y = Convert.ToInt32(yStr);
 
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* РЕЗУЛЬТАТ:                                                              *");
             Console.WriteLine("***************************************************************************");
 
-            bool res = ds.CheckDotInShadedArea(x,y);
-            
-            Console.WriteLine(res);
+            bool result = ds.CheckDotInShadedArea(x, y);
+            Console.WriteLine("Точка с координатами (" + x + ", " + y + ") " + (result ? "попадает" : "не попадает") + " в заштрихованную область.");
 
-            Console.ReadKey();
+            Console.Read();
         }
     }
 }

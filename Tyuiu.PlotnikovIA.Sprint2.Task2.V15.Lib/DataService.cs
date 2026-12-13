@@ -1,33 +1,30 @@
 ﻿using tyuiu.cources.programming.interfaces.Sprint2;
 
-namespace Tyuiu.PlotnikovIA.Sprint2.Task2.V9.Lib
+namespace Tyuiu.PlotnikovIA.Sprint2.Task2.V15.Lib
 {
-    public class DataService : ISprint2Task2V9
+    public class DataService : ISprint2Task2V15
     {
         public bool CheckDotInShadedArea(int x, int y)
         {
-            if (x < 3 || x > 13 || y < 3 || y > 12)
-                return false;
-
-            if (y == 3 && ((x > 5 && x < 9) || x == 13))
-                return false;
-            if (y == 4 && ((x > 5 && x < 9) || x == 13))
-                return false;
-            if (y == 5 && ((x > 4 && x < 8) || x == 13 || x == 3))
-                return false;
-            if (y == 6 && ((x > 4 && x < 7) || x == 3))
-                return false;
-            if ((y == 7 || y == 8) && ((x > 4 && x < 8) || x == 3))
-                return false;
-            if ((y == 9 || y == 10) && (x == 3 || x == 5 || x == 13))
-                return false;
-            if (y == 11 && x == 13)
-                return false;
-            if (y == 12 && (x < 7 || x > 10))
-                return false;
-            return true;
+            return
+                // Ряд 3: X от 2 до 4 и от 8 до 12
+                (y == 3 && ((x >= 2 && x <= 4) || (x >= 8 && x <= 12))) ||
+                // Ряд 4: X от 2 до 12
+                (y == 4 && (x >= 2 && x <= 12)) ||
+                // Ряд 5: X от 1 до 13
+                (y == 5 && (x >= 1 && x <= 13)) ||
+                // Ряд 6: X от 1 до 13
+                (y == 6 && (x >= 1 && x <= 13)) ||
+                // Ряд 7: X от 2 до 13
+                (y == 7 && (x >= 2 && x <= 13)) ||
+                // Ряд 8: X от 2 до 13
+                (y == 8 && (x >= 2 && x <= 13)) ||
+                // Ряды 9, 10, 11: две "ножки" — X от 4 до 6 и от 11 до 13
+                (y >= 9 && y <= 11 && ((x >= 4 && x <= 6) || (x >= 11 && x <= 13))) ||
+                // Ряд 12: левая ножка расширяется (X от 3 до 6), правая (X от 11 до 13)
+                (y == 12 && ((x >= 3 && x <= 6) || (x >= 11 && x <= 13))) ||
+                // Ряд 13: левая ножка уходит влево (X от 1 до 2), правая (X от 12 до 13)
+                (y == 13 && ((x >= 1 && x <= 2) || (x >= 12 && x <= 13)));
         }
-
-       
     }
 }
