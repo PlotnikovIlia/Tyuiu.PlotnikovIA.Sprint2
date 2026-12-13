@@ -8,7 +8,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Tyuiu.PlotnikovIA.Sprint2.Task4.V26.Lib\Tyuiu.PlotnikovIA.Sprint2.Task4.V26.Lib.csproj" />
+    <ProjectReference Include="..\Tyuiu.PlotnikovIA.Sprint2.Task4.V8.Lib\Tyuiu.PlotnikovIA.Sprint2.Task4.V8.Lib.csproj" />
   </ItemGroup>
 
 </Project>

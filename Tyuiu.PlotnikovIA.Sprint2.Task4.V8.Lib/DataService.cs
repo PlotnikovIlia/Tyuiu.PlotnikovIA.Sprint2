@@ -1,20 +1,17 @@
 ﻿using tyuiu.cources.programming.interfaces.Sprint2;
 
-namespace Tyuiu.PlotnikovIA.Sprint2.Task4.V26.Lib
+namespace Tyuiu.PlotnikovIA.Sprint2.Task4.V8.Lib
 {
-    public class DataService : ISprint2Task4V26
+    public class DataService : ISprint2Task4V8
     {
         public double Calculate(double x, double y)
         {
-            bool condition = (x - 2) < (y / 2);
+            // Использование тернарного оператора
+            double z = (x * 2 > y + 15)
+                ? Math.Pow(5 + (Math.Sqrt(y + 5) / Math.Pow(x, 3)), x)
+                : 2 * Math.Pow(x, 2) + 2 * x - (4 + (6 / Math.Pow(y, 2)));
 
-            // Вычисление с помощью тернарного оператора
-            double res = condition
-                ? Math.Pow(10 + 2 / Math.Pow(x, 2), y)
-                : Math.Pow(x, 2) - (1 / y);
-
-            
-            return Math.Round(res, 3);
+            return Math.Round(z, 3);
         }
     }
 }
