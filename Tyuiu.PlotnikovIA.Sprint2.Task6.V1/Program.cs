@@ -1,6 +1,6 @@
-﻿using Tyuiu.PlotnikovIA.Sprint2.Task6.V8.Lib;
+﻿using Tyuiu.PlotnikovIA.Sprint2.Task6.V1.Lib;
 
-namespace Tyuiu.PlotnikovIA.Sprint2.Task6.V8
+namespace Tyuiu.PlotnikovIA.Sprint2.Task6.V1
 {
     internal class Program
     {
@@ -11,37 +11,42 @@ namespace Tyuiu.PlotnikovIA.Sprint2.Task6.V8
             Console.Title = "Спринт #2 | Выполнил: Плотников И. А. | НТм25-1";
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* Спринт #2                                                               *");
-            Console.WriteLine("* Тема: Базовые навыки работы в С#                                        *");
+            Console.WriteLine("* Тема: Сокращенная форма записи оператора switch                         *");
             Console.WriteLine("* Задание #6                                                              *");
-            Console.WriteLine("* Вариант #8                                                              *");
-            Console.WriteLine("* Выполнил: Плотников Илья Алексеевич | НТм25-1                             *");
+            Console.WriteLine("* Вариант #1                                                              *");
+            Console.WriteLine("* Выполнил: Плотников Илья Алексеевич | НТм25-1                           *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* УСЛОВИЕ:                                                                *");
-            Console.WriteLine("* Написать программу, которая использует сокращенную форму записи         *");
-            Console.WriteLine("* оператора switch вычисляет требуемое значение и возвращает результат.   *");
+            Console.WriteLine("* По данному номеру месяца, определите количество дней в этом месяце.     *");
+            Console.WriteLine("*                                                                         *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* ИСХОДНЫЕ ДАННЫЕ:                                                        *");
             Console.WriteLine("***************************************************************************");
 
-
-            int n = 0;
-            Console.WriteLine("Введите n");
-            n = Convert.ToInt16(Console.ReadLine());
-
-            int m = 0;
-            Console.WriteLine("Введите m");
-            m = Convert.ToInt16(Console.ReadLine());
-
+            Console.WriteLine("Введите номер месяца (1-12):");
+            var mStr = Console.ReadLine();
+            if (mStr is null)
+            {
+                Console.WriteLine("Введите нормально в следующий раз");
+                return;
+            }
+            var m = Convert.ToInt32(mStr);
 
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* РЕЗУЛЬТАТ:                                                              *");
             Console.WriteLine("***************************************************************************");
 
-            string res = ds.FindDateOfPreviousDay(n, m);
+            int days = ds.FindMonthDaysCount(m);
+            if (days == 0)
+            {
+                Console.WriteLine("Некорректный номер месяца. Введите число от 1 до 12.");
+            }
+            else
+            {
+                Console.WriteLine($"Количество дней в месяце: {days}");
+            }
 
-            Console.WriteLine(res);
-
-            Console.ReadKey();
+            Console.Read();
         }
     }
 }

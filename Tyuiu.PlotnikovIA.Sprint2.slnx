@@ -30,9 +30,9 @@
     <Project Path="Tyuiu.PlotnikovIA.Sprint2.Task5.V4/Tyuiu.PlotnikovIA.Sprint2.Task5.V4.csproj" Id="6d6ad49f-d0c0-4fbf-8480-3b694905a470" />
   </Folder>
   <Folder Name="/Task6/">
-    <Project Path="Tyuiu.PlotnikovIA.Sprint2.Task6.V8.Lib/Tyuiu.PlotnikovIA.Sprint2.Task6.V8.Lib.csproj" Id="ec1b4e81-ec3f-4e08-9bb7-14501dd2b45a" />
-    <Project Path="Tyuiu.PlotnikovIA.Sprint2.Task6.V8.Test/Tyuiu.PlotnikovIA.Sprint2.Task6.V8.Test.csproj" Id="f4941c45-15b4-4c35-a1d8-233af8c2e57f" />
-    <Project Path="Tyuiu.PlotnikovIA.Sprint2.Task6.V8/Tyuiu.PlotnikovIA.Sprint2.Task6.V8.csproj" Id="119ddf0f-69f7-46ce-8d20-8dcd0b1bfd14" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint2.Task6.V1.Lib/Tyuiu.PlotnikovIA.Sprint2.Task6.V1.Lib.csproj" Id="ec1b4e81-ec3f-4e08-9bb7-14501dd2b45a" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint2.Task6.V1.Test/Tyuiu.PlotnikovIA.Sprint2.Task6.V1.Test.csproj" Id="f4941c45-15b4-4c35-a1d8-233af8c2e57f" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint2.Task6.V1/Tyuiu.PlotnikovIA.Sprint2.Task6.V1.csproj" Id="119ddf0f-69f7-46ce-8d20-8dcd0b1bfd14" />
   </Folder>
   <Folder Name="/Task7/">
     <Project Path="Tyuiu.PlotnikovIA.Sprint2.Task7.V6.Lib/Tyuiu.PlotnikovIA.Sprint2.Task7.V6.Lib.csproj" Id="5ec84ca0-cec6-45e0-be7a-9499443f2cb7" />
