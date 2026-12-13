@@ -2,7 +2,7 @@
 
 namespace Tyuiu.PlotnikovIA.Sprint2.Task1.V18.Lib
 {
-    public class DataService : ISprint2Task0V18
+    public class DataService : ISprint2Task1V18
     {
         public bool[] GetCompareOperations(int a, int b)
         {
