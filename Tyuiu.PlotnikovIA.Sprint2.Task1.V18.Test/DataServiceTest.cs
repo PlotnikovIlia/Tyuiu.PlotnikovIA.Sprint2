@@ -1,6 +1,6 @@
-﻿using Tyuiu.PlotnikovIA.Sprint2.Task1.V12.Lib;
+﻿using Tyuiu.PlotnikovIA.Sprint2.Task1.V18.Lib;
 
-namespace Tyuiu.PlotnikovIA.Sprint2.Task1.V12.Test
+namespace Tyuiu.PlotnikovIA.Sprint2.Task1.V18.Test
 {
     [TestClass]
     public class DataServiceTest
@@ -9,15 +9,11 @@ namespace Tyuiu.PlotnikovIA.Sprint2.Task1.V12.Test
         public void ValidExpression()
         {
             DataService ds = new DataService();
-            int a = 152;
-            int b = 116;
-            int c = 887;
-            int d = 556;
-            bool[] res = new bool[6];
-            res = ds.GetLogicOperations(a, b, c, d);
-            bool[] ans = new bool[6] { true, true, true, false, true, false };
 
-            CollectionAssert.AreEqual(ans, res);
+            bool[] expected = { true, true, true, false, true, false };
+            bool[] actual = ds.GetCompareOperations(155, 696);
+
+            CollectionAssert.AreEqual(expected, actual);
         }
     }
 }
